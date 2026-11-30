@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="wifiOuterGrad" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#80f2ff" />
+      <stop offset="50%" stop-color="#00d2ff" />
+      <stop offset="100%" stop-color="#0072ff" />
+    </linearGradient>
+    <linearGradient id="wifiInnerGrad" x1="0%" y1="0%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#4facfe" />
+      <stop offset="100%" stop-color="#0066eb" />
+    </linearGradient>
+    <linearGradient id="personGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#0061c2" />
+      <stop offset="60%" stop-color="#00357a" />
+      <stop offset="100%" stop-color="#001f4d" />
+    </linearGradient>
+    <linearGradient id="swooshGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0088ff" />
+      <stop offset="100%" stop-color="#00e5ff" />
+    </linearGradient>
+    <linearGradient id="dropGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00a8ff" />
+      <stop offset="100%" stop-color="#00e5ff" />
+    </linearGradient>
+  </defs>
+  <path d="M 102 185 A 195 195 0 0 1 410 185" fill="none" stroke="url(#wifiOuterGrad)" stroke-width="26" stroke-linecap="round" />
+  <path d="M 142 222 A 145 145 0 0 1 370 222" fill="none" stroke="url(#wifiInnerGrad)" stroke-width="24" stroke-linecap="round" />
+  <path d="M 176 226 C 166 238, 160 252, 168 260 C 176 268, 188 260, 186 246 C 185 238, 180 230, 176 226 Z" fill="#0084ff" />
+  <path d="M 192 266 C 185 275, 182 286, 189 292 C 196 298, 205 290, 202 279 C 200 273, 196 269, 192 266 Z" fill="url(#dropGrad)" />
+  <path d="M 336 226 C 346 238, 352 252, 344 260 C 336 268, 324 260, 326 246 C 327 238, 332 230, 336 226 Z" fill="#0084ff" />
+  <path d="M 320 266 C 327 275, 330 286, 323 292 C 316 298, 307 290, 310 279 C 312 273, 316 269, 320 266 Z" fill="url(#dropGrad)" />
+  <path d="M 256 205 C 228 205, 213 226, 215 256 C 216 276, 226 296, 238 304 C 244 308, 268 308, 274 304 C 286 296, 296 276, 297 256 C 299 226, 284 205, 256 205 Z" fill="url(#personGrad)" />
+  <path d="M 168 366 C 168 332, 202 314, 256 314 C 310 314, 344 332, 344 366 C 344 371, 340 374, 334 374 L 178 374 C 172 374, 168 371, 168 366 Z" fill="url(#personGrad)" />
+  <path d="M 205 374 C 235 362, 268 345, 292 321 C 298 323, 304 326, 309 329 C 282 355, 248 368, 224 374 Z" fill="url(#swooshGrad)" />
+  <g stroke="#002b66" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="142" y1="248" x2="142" y2="275" />
+    <path d="M 142 299 L 142 368 Q 142 388 162 388 L 182 388" />
+    <line x1="152" y1="295" x2="178" y2="322" />
+    <path d="M 206 388 L 222 388 L 234 374" />
+    <line x1="370" y1="248" x2="370" y2="275" />
+    <path d="M 370 299 L 370 368 Q 370 388 350 388 L 330 388" />
+    <line x1="360" y1="295" x2="334" y2="322" />
+    <path d="M 306 388 L 290 388 L 278 374" />
+    <line x1="256" y1="374" x2="256" y2="396" />
+  </g>
+  <circle cx="142" cy="287" r="12" fill="#00d2ff" stroke="#002b66" stroke-width="6" />
+  <circle cx="194" cy="388" r="12" fill="#0095ff" stroke="#002b66" stroke-width="6" />
+  <circle cx="256" cy="408" r="13" fill="#0072ff" stroke="#002b66" stroke-width="6" />
+  <circle cx="318" cy="388" r="12" fill="#0095ff" stroke="#002b66" stroke-width="6" />
+  <circle cx="370" cy="287" r="12" fill="#00d2ff" stroke="#002b66" stroke-width="6" />
+</svg>
